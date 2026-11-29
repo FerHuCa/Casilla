@@ -91,3 +91,9 @@ Take the first option that fully works:
 Never cut: validation at trust boundaries, error handling that prevents data loss, security, accessibility, the calibration real hardware needs, anything the user asked for.
 
 (Yes, this file also applies to agents working on the ponytail repo itself. Especially to them.)
+
+## Lecciones y corrección de bugs
+
+Al iniciar sesión lee tasks/lessons.md; tras cada corrección de Fernando agrega la regla ahí.
+
+Corrige bugs y tests fallidos de forma autónoma dentro de tu rama, sin pedir permiso; nunca hagas merge ni push a main sin OK explícito de Fernando.

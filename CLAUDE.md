@@ -75,3 +75,9 @@ Un cambio está hecho solo si cumple todo esto:
 - `docs/pruebas.md`: qué cubre cada prueba de `tests/`.
 - `docs/claude-partidas.md`: comentario de partida y ejercicios de tus errores con IA (`cx`, caché, gasto, errores de clave).
 - `docs/pendientes.md`: pendientes conocidos.
+
+## Lecciones y corrección de bugs
+
+Al iniciar sesión lee tasks/lessons.md; tras cada corrección de Fernando agrega la regla ahí.
+
+Corrige bugs y tests fallidos de forma autónoma dentro de tu rama, sin pedir permiso; nunca hagas merge ni push a main sin OK explícito de Fernando.
